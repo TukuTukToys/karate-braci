@@ -1,6 +1,6 @@
-# Karate Braci
+# Karate Brothers
 
-Przeglądarkowa gra karate 3D na telefon (Android i iPhone). Antoni i Wiktor walczą w dojo, drugim bratem steruje komputer.
-5 poziomów trudności: 3 wygrane z rzędu dają wyższy pas, przegrana cofa na biały. Wyniki zapisują się na telefonie.
+A 3D karate game for phones (Android and iPhone), played in the browser. Antoni and Wiktor fight in a dojo; the computer plays the other brother.
+Five levels: 3 wins in a row earn the next belt, a loss sends you back to the white belt. Scores are saved on the phone.
 
-Gra działa z GitHub Pages: plik `index.html` w głównym katalogu.
+Served by GitHub Pages from `index.html` in the root folder.

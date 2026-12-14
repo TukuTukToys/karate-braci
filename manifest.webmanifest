@@ -1,6 +1,6 @@
 {
-  "name": "Karate Braci",
-  "short_name": "Karate Braci",
+  "name": "Karate Brothers",
+  "short_name": "Karate Bros",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
@@ -8,7 +8,15 @@
   "background_color": "#16110d",
   "theme_color": "#16110d",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
